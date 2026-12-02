@@ -1,0 +1,103 @@
+Independent ground truth for the 3 test pages (collected 2026-12-02 with a separate script).
+
+{
+ "url": "https://example.com/",
+ "status": 200,
+ "final": "https://example.com/",
+ "redirects": [],
+ "html_lang": "en",
+ "title": "Example Domain",
+ "meta_desc_len": 0,
+ "viewport": "width=device-width,initial-scale=1",
+ "canonical": null,
+ "meta_robots": null,
+ "og": [],
+ "twitter": [],
+ "jsonld_types": [],
+ "hreflang_links": 0,
+ "h1": 0,
+ "h2": 0,
+ "imgs_total": 0,
+ "imgs_inside_links": 0,
+ "imgs_no_alt_attr": 0,
+ "imgs_empty_alt": 0,
+ "imgs_lazy": 0,
+ "links_total": 0,
+ "scripts": 1,
+ "body_text_chars": 171,
+ "hdr": {
+  "content-type": "text/html; charset=utf-8",
+  "content-encoding": "gzip"
+ },
+ "robots_txt": 404,
+ "robots_sitemaps": [],
+ "robots_ai_bots": []
+}
+-----
+{
+ "url": "https://en.wikipedia.org/wiki/Search_engine_optimization",
+ "status": 200,
+ "final": "https://en.wikipedia.org/wiki/Search_engine_optimization",
+ "redirects": [],
+ "html_lang": "en",
+ "title": "Search engine optimization - Wikipedia",
+ "meta_desc_len": 0,
+ "viewport": "width=1120",
+ "canonical": "https://en.wikipedia.org/wiki/Search_engine_optimization",
+ "meta_robots": "max-image-preview:standard",
+ "og": [
+  "og:title",
+  "og:type"
+ ],
+ "twitter": [],
+ "jsonld_types": [
+  [
+   "Article"
+  ]
+ ],
+ "hreflang_links": 0,
+ "h1": 1,
+ "h2": 10,
+ "imgs_total": 16,
+ "imgs_inside_links": 8,
+ "imgs_no_alt_attr": 2,
+ "imgs_empty_alt": 6,
+ "imgs_lazy": 12,
+ "links_total": 729,
+ "scripts": 5,
+ "body_text_chars": 39177,
+ "hdr": {
+  "strict-transport-security": "max-age=106384710; includeSubDomains; preload",
+  "content-security-policy": "script-src 'unsafe-eval' blob: 'self' meta.wikimedia.org *.wikimedia.org *.wikipedia.org *.wikinews.…[truncated]"url": "https://todomvc.com/examples/react/dist/",
+ "status": 200,
+ "final": "https://todomvc.com/examples/react/dist/",
+ "redirects": [],
+ "html_lang": "en",
+ "title": "TodoMVC: React",
+ "meta_desc_len": 27,
+ "viewport": "width=device-width,initial-scale=1",
+ "canonical": null,
+ "meta_robots": null,
+ "og": [],
+ "twitter": [],
+ "jsonld_types": [],
+ "hreflang_links": 0,
+ "h1": 0,
+ "h2": 0,
+ "imgs_total": 0,
+ "imgs_inside_links": 0,
+ "imgs_no_alt_attr": 0,
+ "imgs_empty_alt": 0,
+ "imgs_lazy": 0,
+ "links_total": 1,
+ "scripts": 2,
+ "body_text_chars": 86,
+ "hdr": {
+  "content-type": "text/html; charset=utf-8",
+  "content-encoding": "gzip"
+ },
+ "robots_txt": 404,
+ "robots_sitemaps": [],
+ "robots_ai_bots": []
+}
+-----

@@ -1,0 +1,62 @@
+### URL: https://en.wikipedia.org/wiki/Search_engine_optimization  keyword: seo
+Fetching Web Page. Please wait...
+Total time taken to fetch the web page: 0.45 seconds
+
+
+
+1.0 Analyzing Title
+Keyword not Found in Title
+Your title length is 38 which is under 60 characters:
+Search engine optimization - Wikipedia
+
+
+
+2.0 Looking for Stop Words in your page title
+No stop words were found in your title
+
+
+
+3.0 Analyzing Images on the entire page...
+3.1 Looking for Keyword in images...
+No images found with a matching keyword
+Warning!! 3 images found with missing alt tags
+/static/images/icons/enwiki-25.svg
+//thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/PageRanks-Example.svg/250px-PageRanks-Example.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail
+//thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Demystifying_Search_Engine_Optimization_-viz_notes-_-wcyvr_%288084222814%29.jpg/500px-Demystifying_Search_Engine_Optimization_-viz_notes-_-wcyvr_%288084222814%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail
+
+
+
+4.0 Analyzing Metadata Description on your page
+Warning: Metadata description tag does not exist on your page
+
+
+
+5.0 Analyzing Metadata Keywords on your page
+Warning: Metadata keywords tag does not exist on your page
+
+
+
+6.0 Analyzing H1 and H2 on your page
+Found H1 and H2 tags on the page
+
+
+
+7.0 Analyzing Anchor tags on the page
+Anchor text contains generic text: article
+Warning: Total 339 links found with missing title tags
+Displaying first 5 links with missing title tag:
+#bodyContent
+/wiki/Main_Page
+https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=en.wikipedia.org&uselang=en
+https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=en.wikipedia.org&uselang=en
+#
+
+
+
+7.0 Analysing Social Media Impact of Web page
+Number of Facebook Share:0 Number of Twitter Tweets 0
+
+
+
+8.0 GOOGLE PAGESPEED INSIGHTS RESULTS
+!! google_checker CRASHED: JSONDecodeError: Expecting value: line 1 column 1 (char 0)

@@ -1,0 +1,51 @@
+### URL: https://example.com/  keyword: example
+Fetching Web Page. Please wait...
+Total time taken to fetch the web page: 0.39 seconds
+
+
+
+1.0 Analyzing Title
+Keyword not Found in Title
+Your title length is 14 which is under 60 characters:
+Example Domain
+
+
+
+2.0 Looking for Stop Words in your page title
+Warning!! Found 1 stop words in your title. You should consider removing them: ['example']
+
+
+
+3.0 Analyzing Images on the entire page...
+3.1 Looking for Keyword in images...
+No images found with a matching keyword
+No images found with missing alt tags
+
+
+
+4.0 Analyzing Metadata Description on your page
+Warning: Metadata description tag does not exist on your page
+
+
+
+5.0 Analyzing Metadata Keywords on your page
+Warning: Metadata keywords tag does not exist on your page
+
+
+
+6.0 Analyzing H1 and H2 on your page
+Warning: Missing H1 tags
+
+
+
+7.0 Analyzing Anchor tags on the page
+
+
+
+7.0 Analysing Social Media Impact of Web page
+Number of Facebook Share:0 Number of Twitter Tweets 0
+
+
+
+8.0 GOOGLE PAGESPEED INSIGHTS RESULTS
+!! google_checker CRASHED: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
