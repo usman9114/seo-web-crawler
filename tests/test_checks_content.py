@@ -94,3 +94,10 @@ def test_duplicate_meta_descriptions():
     a = make_ctx(d, url=f"{ORIGIN}/a/")
     b = make_ctx(d, url=f"{ORIGIN}/b/")
     assert run_check("meta-description-duplicate", site_ctx([a, b]))
+
+
+def test_missing_h1_in_empty_js_shell_is_info_not_warning():
+    shell = run_check("h1-present", make_ctx(fixture="spa_shell.html"))
+    assert shell[0].severity is Severity.INFO and "may exist once rendered" in shell[0].found
+    rendered = make_ctx(fixture="spa_shell.html", rendered=True)
+    assert run_check("h1-present", rendered)[0].severity is Severity.WARNING

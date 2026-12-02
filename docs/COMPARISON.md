@@ -54,14 +54,17 @@ Score **75/100**: [`docs/after/after_wikipedia_seo.md`](after/after_wikipedia_se
 | v1 said | Verdict | v2 says |
 |---|---|---|
 | "Description is too short (less than 140 characters)" | There is no minimum length (Google: snippets are generated, no length limit) | Not checked |
-| "Missing H1 tags" | True of the **raw HTML** but false for what a browser/Googlebot sees after rendering | Raw: warning + info "Likely JavaScript-rendered page"; **rendered**: no warning |
+| "Missing H1 tags" | True of the **raw HTML** but false for what a browser/Googlebot sees after rendering | Raw: only an `info` ("empty JavaScript app shell, may exist once rendered") plus info `js-shell-detected`; **rendered** (`--render`): the `<h1>` is found, no note |
 | "1 links found with missing title tags" | Not an SEO issue | Not checked |
 
-Raw HTML score **95/100**; rendered (`--render`) **100/100**, words visible 14 -> 116:
+Both runs score **100/100**, but the raw-HTML report says plainly that it describes an empty shell
+(14 visible words); the rendered run sees 116 words and the real DOM:
 [`raw`](after/after_todomvc_react_raw.md), [`rendered`](after/after_todomvc_react_rendered.md).
+(An earlier iteration reported the missing H1 on the raw shell as a warning (95/100); testing the agent
+skill showed that was a probable false positive, so it was downgraded. See `TESTING.md`.)
 
 ## What v2 does *not* claim
 
 * It does not say pages with a "good" score will rank; Google publishes no such score.
 * 3 pages is a smoke test, not a benchmark. The wider test matrix for the agent-skill build is in
-  `seo-audit-skill/TESTING.md`.
+  [`TESTING.md`](../TESTING.md).

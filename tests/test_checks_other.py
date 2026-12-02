@@ -51,9 +51,10 @@ def test_image_checks():
     assert run_check("img-modern-format", good) == []
 
 
-def test_lazy_loaded_first_image_warns():
+def test_lazy_loaded_first_image_is_flagged_as_info():
     html = '<img src="/hero.jpg" alt="h" loading="lazy" width="1" height="1"><img src="/b.jpg" alt="b">'
-    assert run_check("img-lazy-first", make_ctx(html))[0].severity is Severity.WARNING
+    # a heuristic (the first image is often, not always, the LCP element), so info only
+    assert run_check("img-lazy-first", make_ctx(html))[0].severity is Severity.INFO
 
 
 def test_legacy_formats_flagged_only_when_no_modern_alternative():

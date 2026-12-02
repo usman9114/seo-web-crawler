@@ -139,6 +139,17 @@ def h1_present(ctx: PageContext) -> list[Finding] | None:
     if not _html_ok(ctx):
         return None
     h1s = [t for lvl, t in ctx.page.headings if lvl == 1]  # type: ignore[union-attr]
+    if not h1s and ctx.page.root_ids and ctx.page.word_count < 40 and not ctx.rendered:  # type: ignore[union-attr]
+        # Empty JS app shell: the heading probably exists after rendering, so don't claim a defect.
+        return [
+            finding(
+                INFO,
+                "No <h1> in the server HTML (empty JavaScript app shell, so it may exist once rendered).",
+                "Google renders JavaScript, but a main heading in the initial HTML is more reliable and helps other crawlers and screen readers.",
+                "Re-run with --render to check the rendered DOM; consider server-side rendering.",
+                SRC["title"],
+            )
+        ]
     if not h1s:
         return [
             finding(

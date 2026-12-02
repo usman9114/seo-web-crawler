@@ -80,7 +80,7 @@ def img_lazy_first(ctx: PageContext) -> list[Finding] | None:
     if first["loading"] == "lazy" and first["fetchpriority"] != "low":
         return [
             finding(
-                WARNING,
+                INFO,
                 f'The first image on the page is loading="lazy" ({first["src"][:80]}).',
                 "web.dev: 'Never lazy-load your LCP image, as that will always lead to unnecessary resource load delay.' (Heuristic: the first image is often the hero/LCP element.)",
                 'Remove loading="lazy" from above-the-fold images; optionally add fetchpriority="high" to the LCP image only.',

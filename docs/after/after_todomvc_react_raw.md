@@ -1,28 +1,17 @@
 # SEO audit: https://todomvc.com/examples/react/dist/
 
-- **Score:** 95/100 (good)
-- **Findings:** 0 critical, 1 warning, 12 info
+- **Score:** 100/100 (good)
+- **Findings:** 0 critical, 0 warning, 13 info
 - **Pages audited:** 1 (raw HTML, no JavaScript executed)
-- **Run:** 2026-12-02T22:42:56+00:00 UTC
+- **Run:** 2026-12-02T22:59:02+00:00 UTC
 
 ## How the score works
 
 Score = 100 minus deductions. Critical findings deduct 15 points, warnings 5, info 0. A site-wide problem deducts the full amount; a per-page problem deducts the amount multiplied by the share of audited pages affected. Each check is counted once, at its worst severity. Debated checks never deduct. Floor 0. This is a prioritisation aid, not a Google metric.
 
-| Check | Severity | Scope | Pages affected | Points lost |
-|---|---|---|---|---|
-| `h1-present` | warning | page | 1/1 | -5.0 |
+No deductions.
 
-## 🟠 Warning (1 check)
-
-### H1 heading (`h1-present`)
-
-- **Found:** No <h1> in the HTML.
-- **Why it matters:** Google uses 'the main visual title, heading elements, and other large and prominent text' when building title links; a clear main heading helps users and screen readers too.
-- **Fix:** Add one <h1> that names the page's main topic. (If this is a JavaScript-rendered page, re-run with --render.)
-- **Source:** <https://developers.google.com/search/docs/appearance/title-link>
-
-## 🔵 Info (12 checks)
+## 🔵 Info (13 checks)
 
 ### AI crawler rules in robots.txt (`ai-crawler-rules`)
 
@@ -37,6 +26,13 @@ Score = 100 minus deductions. Critical findings deduct 15 points, warnings 5, in
 - **Why it matters:** Without a canonical, Google chooses one itself when URL variants (tracking parameters, http/https, www) show the same content.
 - **Fix:** Add <link rel="canonical" href="https://…"> pointing to the preferred absolute URL.
 - **Source:** <https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls>
+
+### H1 heading (`h1-present`)
+
+- **Found:** No <h1> in the server HTML (empty JavaScript app shell, so it may exist once rendered).
+- **Why it matters:** Google renders JavaScript, but a main heading in the initial HTML is more reliable and helps other crawlers and screen readers.
+- **Fix:** Re-run with --render to check the rendered DOM; consider server-side rendering.
+- **Source:** <https://developers.google.com/search/docs/appearance/title-link>
 
 ### Strict-Transport-Security (`hsts`)
 

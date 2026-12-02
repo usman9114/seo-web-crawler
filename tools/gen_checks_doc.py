@@ -24,7 +24,12 @@ def main() -> None:
         "",
     ]
     for cat in sorted(by_cat):
-        lines += [f"## {cat}", "", "| id | what it checks | scope | primary source |", "|---|---|---|---|"]
+        lines += [
+            f"## {cat}",
+            "",
+            "| id | what it checks | scope | primary source |",
+            "|---|---|---|---|",
+        ]
         for s in sorted(by_cat[cat], key=lambda s: s.id):
             flag = " **DEBATED**" if s.debated else ""
             lines.append(f"| `{s.id}` | {s.title}{flag} | {s.scope} | <{s.source}> |")

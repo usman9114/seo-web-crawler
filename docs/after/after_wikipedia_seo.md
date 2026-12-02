@@ -3,7 +3,7 @@
 - **Score:** 75/100 (needs work)
 - **Findings:** 0 critical, 5 warning, 10 info
 - **Pages audited:** 1 (raw HTML, no JavaScript executed)
-- **Run:** 2026-12-02T22:43:31+00:00 UTC
+- **Run:** 2026-12-02T22:58:55+00:00 UTC
 
 ## How the score works
 

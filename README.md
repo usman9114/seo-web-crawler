@@ -82,6 +82,12 @@ amount; a per-page problem deducts it multiplied by the share of audited pages a
 counts once, at its worst severity; debated checks never deduct. Every report prints the table of
 deductions. Google publishes no such score: treat it as a way to prioritise, not as a ranking.
 
+## Agent skill
+
+[`seo-audit-skill/`](seo-audit-skill) packages the same checks as a self-contained
+[Agent Skill](https://agentskills.io/specification) (`SKILL.md` + three standard-library scripts + a
+reference), for use by AI coding agents with no installation. How it was tested: [`TESTING.md`](TESTING.md).
+
 ## Crawling politely
 
 * Identifies itself: `seo-audit/2.0.0 (open-source SEO audit tool; honours robots.txt)`.

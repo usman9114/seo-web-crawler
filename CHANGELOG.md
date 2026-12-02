@@ -28,6 +28,12 @@ check.
 - Transparent 0-100 score with a per-check deduction table in every report.
 - GitHub Actions CI: lint + format + mypy, tests on Python 3.11-3.13, optional live integration job.
 
+- `seo-audit-skill/`: the checks repackaged as an Agent Skill (three standalone stdlib scripts that pass
+  JSON through stdin/stdout, `SKILL.md`, `references/checks.md`), tested in a real agent on 9 site
+  situations (see `TESTING.md`).
+- A missing `<h1>` on an empty JavaScript app shell is `info`, not `warning`; `img-lazy-first` is `info`
+  (it is a heuristic for the LCP element).
+
 ### Removed (and why - see `AUDIT.md`)
 - Meta keywords, keyword-density and stop-word analysis, fixed title/description length limits,
   word-count targets and heading-order-as-ranking checks: Google's documentation says none of these

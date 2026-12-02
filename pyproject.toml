@@ -46,6 +46,11 @@ ignore = ["E501", "RUF001", "RUF002", "RUF003"]
 
 [tool.ruff.lint.per-file-ignores]
 "tests/**" = ["B011"]
+# Standalone, deliberately compact agent-skill scripts: must run as single files with no imports from this repo.
+"seo-audit-skill/**" = ["RUF012", "SIM105", "SIM108", "E731", "B007"]
+
+[tool.ruff.format]
+exclude = ["seo-audit-skill/**/*.py"]
 
 [tool.mypy]
 python_version = "3.11"
