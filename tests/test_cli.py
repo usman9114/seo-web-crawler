@@ -30,6 +30,11 @@ def test_all_formats_written_to_dir(tmp_path, capsys):
     assert json.loads((tmp_path / "seo-audit.json").read_text())["url"] == "https://a.test/"
 
 
+def test_single_format_out_directory_does_not_crash(tmp_path):
+    assert cli.main(["https://a.test/", "--format", "html", "--out", str(tmp_path)]) == 0
+    assert (tmp_path / "seo-audit.html").read_text().lstrip().lower().startswith("<!doctype html")
+
+
 def test_all_requires_out(capsys):
     assert cli.main(["https://a.test/", "--format", "all"]) == 2
 

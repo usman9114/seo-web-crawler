@@ -90,7 +90,7 @@ def _write(fmt: str, text: str, out: str | None, multi: bool) -> None:
         sys.stdout.write(text)
         return
     path = Path(out)
-    if multi:
+    if multi or path.is_dir():
         path.mkdir(parents=True, exist_ok=True)
         path = path / f"seo-audit.{EXTENSIONS[fmt]}"
     else:

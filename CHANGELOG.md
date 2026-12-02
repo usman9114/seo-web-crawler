@@ -34,6 +34,8 @@ check.
 - A missing `<h1>` on an empty JavaScript app shell is `info`, not `warning`; `img-lazy-first` is `info`
   (it is a heuristic for the LCP element).
 
+- `--out` pointing at an existing directory with a single `--format` now writes `seo-audit.<ext>` there instead of crashing.
+
 ### Removed (and why - see `AUDIT.md`)
 - Meta keywords, keyword-density and stop-word analysis, fixed title/description length limits,
   word-count targets and heading-order-as-ranking checks: Google's documentation says none of these
