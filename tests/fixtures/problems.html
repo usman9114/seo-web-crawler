@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+<head>
+<title>Home</title>
+<title>Second title</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="">
+<meta name="viewport" content="width=1024, user-scalable=no">
+<link rel="canonical" href="/relative-canonical">
+<link rel="canonical" href="https://example.test/other/">
+<link rel="alternate" hreflang="en-uk" href="/uk/">
+<link rel="alternate" hreflang="es-419" href="https://example.test/es/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", }</script>
+<script type="application/ld+json">{"name": "no context or type"}</script>
+<script src="http://cdn.example.test/a.js"></script>
+<script src="/b.js"></script><script src="/c.js"></script><script src="/d.js"></script>
+</head>
+<body>
+<h1></h1>
+<h3>Skipped a level</h3>
+<h1>Another h1</h1>
+<p>Short.</p>
+<a href="/a/">click here</a> <a href="/b/">read more</a> <a href="/c/">here</a>
+<a href="/empty/"></a>
+<a href="javascript:void(0)">js link</a>
+<a href="/nf/" rel="nofollow">internal nofollow</a>
+<img src="/no-alt.jpg"><img src="/b.png" alt=""><img src="/c.gif" alt="c"><img src="http://example.test/insecure.jpg" alt="x">
+</body>
+</html>
